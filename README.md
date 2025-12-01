@@ -1,1 +1,1 @@
-![](img/rosesbleed_hero_banner.gif)
+![](img/rosesbleed_banner_fixed.gif)
